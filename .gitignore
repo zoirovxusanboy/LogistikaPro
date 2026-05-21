@@ -1,0 +1,58 @@
+# ===== Secrets / environment =====
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.local
+**/.env.*.local
+
+# ===== Python (backend) =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+wheels/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# ===== Node / Next.js (frontend) =====
+node_modules/
+.next/
+out/
+.pnp
+.pnp.js
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== Backups & local artifacts =====
+*.backup_*
+src.backup_*/
+*.bak
+
+# ===== User uploads / runtime data =====
+logistika_app/uploads/
+uploads/
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== Misc =====
+*.pem
+*.key
